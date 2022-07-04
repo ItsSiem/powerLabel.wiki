@@ -6,8 +6,8 @@ This will mostly include individual components like memory modules or disks.
 
 
 ## Categories
-* (Motherboards)[]
-* Bioses
+* [Motherboards](https://github.com/ItsSiem/powerLabel/wiki/Unsupported-Hardware#motherboards)
+* [Bioses](https://github.com/ItsSiem/powerLabel/wiki/Unsupported-Hardware#bioses)
 
 
 ## Motherboards
