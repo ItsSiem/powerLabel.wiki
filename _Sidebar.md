@@ -1,4 +1,4 @@
 # Quick links
-* [Home]()
+* ### [Home]()
 * [Unsupported Hardware]()
 * [System Requirements]()
