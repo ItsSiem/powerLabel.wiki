@@ -35,3 +35,5 @@ The bios, having only two properties (version and date), is to my experience qui
 * [Disks larger then 1TB are rounded down to an interger](https://github.com/ItsSiem/powerLabel/issues/2) this is a known issue and will get fixed. I have encountered this issue with SSD's larger then 1TB. However this behaviour only affects the UI the true capacity is getting stored in the database.
 
 ## Video controllers
+**NOTE:** The videocontrollers have a vram attribute, however this value is stored as an unsigned 32 bit integer these integers max out at 4GB(in bytes). This means that the size of the vram attribute is limited to 4GB.
+* None
