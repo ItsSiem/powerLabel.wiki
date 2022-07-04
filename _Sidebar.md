@@ -1,4 +1,4 @@
 # Quick links
-* ### [Home]()
+* ### [Home](github.com/ItsSiem/powerLabel/wiki)
 * ### [Unsupported Hardware]()
 * ### [System Requirements]()
