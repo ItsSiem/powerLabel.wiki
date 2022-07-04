@@ -10,6 +10,10 @@ This means that there most likely are uncountable incompatibilities that are not
 ## Categories
 * [Motherboards](https://github.com/ItsSiem/powerLabel/wiki/Unsupported-Hardware#motherboards)
 * [Bioses](https://github.com/ItsSiem/powerLabel/wiki/Unsupported-Hardware#bioses)
+* [Processors](https://github.com/ItsSiem/powerLabel/wiki/Unsupported-Hardware#processors)
+* [Memory](https://github.com/ItsSiem/powerLabel/wiki/Unsupported-Hardware#memory)
+* [Disks](https://github.com/ItsSiem/powerLabel/wiki/Unsupported-Hardware#disks)
+* [Video controllers](https://github.com/ItsSiem/powerLabel/wiki/Unsupported-Hardware#video-controllers)
 
 
 ## Motherboards
@@ -18,3 +22,16 @@ So far, I have not found completely incompatible motherboards. However it should
 * Probably most consumer motherboards
 
 ## Bioses
+The bios, having only two properties (version and date), is to my experience quite unlikely to have detection failures.
+* None
+
+## Processors
+* Some AMD CPU's (they will get trimmed by the Intel regexes, they will probably still be recognizable)
+
+## Memory
+* **[M393B4G70EMB-CK0](https://www.memory4less.com/samsung-m393b4g70emb-ck0)** (Samsung 32GB PC3-12800R) does not populate the capacity field for some reason. Discovered at [T7500 Compatibility](https://github.com/ItsSiem/powerLabel/issues/3).
+
+## Disks
+* [Disks larger then 1TB are rounded down to an interger](https://github.com/ItsSiem/powerLabel/issues/2) this is a known issue and will get fixed. I have encountered this issue with SSD's larger then 1TB. However this behaviour only affects the UI the true capacity is getting stored in the database.
+
+## Video controllers
